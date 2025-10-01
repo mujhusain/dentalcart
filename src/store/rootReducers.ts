@@ -11,7 +11,7 @@ const persistConfig = {
 const persistedUserReducer = persistReducer(persistConfig, authReducer);
 
 const rootReducer = combineReducers({
-  auth: persistedUserReducer,
+  auth: authReducer,
 });
 
 export default rootReducer;

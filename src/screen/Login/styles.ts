@@ -43,7 +43,11 @@ const styles = StyleSheet.create({
         borderRadius: 10,
         paddingHorizontal: 10
     },
-    
+    errorText:{
+        color:'red',
+        fontSize:12
+    }
+
 });
 
 export default styles;
